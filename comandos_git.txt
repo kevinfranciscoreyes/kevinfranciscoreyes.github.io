@@ -1,0 +1,25 @@
+git version
+Verifica la versión actual de Git instalada en el sistema para confirmar su correcto funcionamiento
+ejemplo: kevin@DESKTOP-HLH5OU1 MINGW64 ~/Desktop/Bootcamp 45-6/KFR.github.io (main)
+$ git version
+git version 2.51.2.windows.1
+
+git init
+Inicializa un repositorio de Git local en la carpeta actual para que el sistema empiece a rastrear y vigilar los cambios del proyecto.
+ejemplo: 
+kevin@DESKTOP-HLH5OU1 MINGW64 ~/Desktop/Bootcamp 45-6/KFR.github.io (main)
+$ git init
+Reinitialized existing Git repository in C:/Users/kevin/Desktop/Bootcamp 45-6/KF
+R.github.io/.git/
+
+git add
+agrega los archivos nuevos o modificados a area de prepaparación (stanging area) antes de guardarlos. Si se usa un . agrega todo lo que cambio de una sola vez.
+ejemplo git add .
+
+git commit
+Registra y guarda de forma permanente en el historial de cambios que estaban en el area de preparación, sellandolos en un mensaje descriptivo.
+git commit -m "Mensaje explicativo del cambio"
+
+git status
+Muesta el estado actual del repostorio, informa que archivos se modificaron, cuales estan listos para guardarse en la caja y cuales aún no estan siendo restreados (untracked) por Git.
+
