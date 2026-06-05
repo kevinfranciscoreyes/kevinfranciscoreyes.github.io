@@ -22,4 +22,4 @@ git commit -m "Mensaje explicativo del cambio"
 
 git status
 Muesta el estado actual del repostorio, informa que archivos se modificaron, cuales estan listos para guardarse en la caja y cuales aún no estan siendo restreados (untracked) por Git.
-
+ejemplo: git estatus
